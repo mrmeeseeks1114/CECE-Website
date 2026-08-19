@@ -1,0 +1,555 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #fffaf0;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.navbar {
+    background: #f26b0f;
+    min-height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 7%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 28px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 8px 0;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #fff1b8;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    min-height: 520px;
+
+    background:
+        linear-gradient(
+            rgba(242, 107, 15, 0.82),
+            rgba(188, 67, 0, 0.88)
+        ),
+        url("images/cece-logo.png");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero-content {
+    max-width: 900px;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 50px;
+    line-height: 1.15;
+    margin-bottom: 20px;
+    text-shadow: 2px 3px 5px rgba(0, 0, 0, 0.25);
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 32px;
+}
+
+.btn {
+    display: inline-block;
+    background: white;
+    color: #e85d04;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+}
+
+.btn:hover {
+    background: #fff1b8;
+    transform: translateY(-2px);
+}
+
+/* =========================
+   WELCOME
+========================= */
+
+.welcome {
+    text-align: center;
+    padding: 75px 10%;
+    background: #fffaf0;
+}
+
+.welcome h2 {
+    color: #e85d04;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.welcome p {
+    max-width: 850px;
+    margin: auto;
+    color: #666;
+    font-size: 17px;
+}
+
+/* =========================
+   GENERAL CARDS
+========================= */
+
+.highlights,
+.organization-grid,
+.activity-grid,
+.faculty-grid,
+.officer-grid {
+    max-width: 1100px;
+    margin: auto;
+    padding: 50px 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card,
+.organization-card,
+.activity-card,
+.faculty-card,
+.officer-card,
+.course-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+
+    border: 1px solid #f3d1a8;
+
+    box-shadow: 0 5px 18px rgba(150, 70, 0, 0.10);
+
+    transition: 0.3s;
+}
+
+.card:hover,
+.organization-card:hover,
+.activity-card:hover,
+.faculty-card:hover,
+.officer-card:hover,
+.course-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(150, 70, 0, 0.18);
+}
+
+.card h3,
+.organization-card h2,
+.activity-card h2,
+.course-card h2 {
+    color: #e85d04;
+    margin-bottom: 12px;
+}
+
+/* =========================
+   PAGE HEADER
+========================= */
+
+.page-header {
+    background:
+        linear-gradient(
+            135deg,
+            #f26b0f,
+            #d94f00
+        );
+
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+
+    border-bottom: 6px solid #ffb703;
+}
+
+.page-header h1 {
+    font-size: 44px;
+    margin-bottom: 10px;
+}
+
+.page-header p {
+    font-size: 18px;
+}
+
+/* =========================
+   COURSES
+========================= */
+
+.content-section {
+    max-width: 1000px;
+    margin: auto;
+    padding: 60px 20px;
+}
+
+.course-card {
+    margin-bottom: 25px;
+    border-left: 6px solid #f26b0f;
+}
+
+.course-card h2 {
+    color: #e85d04;
+}
+
+.course-card p {
+    color: #666;
+}
+
+/* =========================
+   ORGANIZATIONS
+========================= */
+
+.organization-grid {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.organization-card {
+    text-align: center;
+    border-top: 5px solid #f26b0f;
+}
+
+.org-icon {
+    width: 75px;
+    height: 75px;
+
+    background: #f26b0f;
+    color: white;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 20px;
+
+    font-size: 30px;
+    font-weight: bold;
+
+    box-shadow: 0 5px 12px rgba(242, 107, 15, 0.25);
+}
+
+.organization-card p {
+    color: #666;
+}
+
+/* =========================
+   ACTIVITIES
+========================= */
+
+.activity-grid {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.activity-card {
+    min-height: 180px;
+    border-bottom: 5px solid #f26b0f;
+}
+
+.activity-card p {
+    color: #666;
+}
+
+/* =========================
+   FACULTY CARDS
+========================= */
+
+.faculty-grid {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.faculty-card {
+    text-align: center;
+}
+
+.faculty-photo {
+    height: 180px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #f26b0f,
+            #ff9f1c
+        );
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+    font-weight: bold;
+
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.faculty-card h2 {
+    font-size: 19px;
+    color: #e85d04;
+}
+
+.faculty-card p {
+    color: #777;
+}
+
+/* =========================
+   FACULTY TABLE
+========================= */
+
+.faculty-section {
+    padding: 60px 20px;
+    background: #fffaf0;
+}
+
+.faculty-table-container {
+    max-width: 1050px;
+    margin: auto;
+    overflow-x: auto;
+}
+
+.faculty-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 5px 20px rgba(150, 70, 0, 0.12);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.faculty-table th {
+    background: #f26b0f;
+    color: white;
+    padding: 17px 15px;
+    text-align: left;
+    font-size: 16px;
+}
+
+.faculty-table td {
+    padding: 15px;
+    border-bottom: 1px solid #f0d8bd;
+    color: #444;
+}
+
+.faculty-table tbody tr:nth-child(even) {
+    background: #fff8ed;
+}
+
+.faculty-table tbody tr:hover {
+    background: #ffe8cc;
+}
+
+.faculty-table td:first-child {
+    width: 60px;
+    text-align: center;
+    font-weight: bold;
+    color: #e85d04;
+}
+
+.faculty-table td:nth-child(2) {
+    font-weight: bold;
+    color: #444;
+}
+
+.faculty-table td:nth-child(3) {
+    color: #e85d04;
+    font-weight: 600;
+}
+
+/* =========================
+   OFFICERS
+========================= */
+
+.officers-section {
+    padding: 50px 20px;
+    background: #fffaf0;
+}
+
+.section-title {
+    max-width: 1100px;
+    margin: 45px auto 0;
+
+    text-align: center;
+
+    color: #e85d04;
+    font-size: 29px;
+
+    position: relative;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+
+    width: 70px;
+    height: 4px;
+
+    background: #ffb703;
+
+    margin: 10px auto;
+    border-radius: 5px;
+}
+
+.officer-grid {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.officer-card {
+    text-align: center;
+
+    border-top: 5px solid #f26b0f;
+}
+
+.officer-card h3 {
+    color: #e85d04;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.officer-card p {
+    color: #555;
+    font-weight: bold;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #d94f00;
+    color: white;
+    text-align: center;
+    padding: 28px;
+    margin-top: 40px;
+
+    border-top: 5px solid #ffb703;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        height: auto;
+        flex-direction: column;
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .highlights,
+    .activity-grid,
+    .officer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .faculty-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 450px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .highlights,
+    .organization-grid,
+    .activity-grid,
+    .faculty-grid,
+    .officer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page-header h1 {
+        font-size: 32px;
+    }
+
+    /* Faculty table on mobile */
+    .faculty-table th,
+    .faculty-table td {
+        padding: 12px 10px;
+        font-size: 14px;
+    }
+}
